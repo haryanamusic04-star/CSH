@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">CSC Seva Haryana</string>
+    <string name="portal_subtitle">cscsevaharyana.blogspot.com</string>
+    <string name="portal_url" translatable="false">https://cscsevaharyana.blogspot.com/</string>
+
+    <!-- Google AdMob Official Test IDs (Replace with your live AdMob IDs before publishing) -->
+    <string name="admob_app_id" translatable="false">ca-app-pub-3940256099942544~3347511713</string>
+    <string name="admob_banner_unit_id" translatable="false">ca-app-pub-3940256099942544/6300978111</string>
+    <string name="admob_interstitial_unit_id" translatable="false">ca-app-pub-3940256099942544/1033173712</string>
+
+    <!-- Actions & Labels -->
+    <string name="action_refresh">Reload page</string>
+    <string name="action_share">Share link</string>
+    <string name="action_open_browser">Open in browser</string>
+    <string name="action_back">Go back</string>
+    <string name="action_forward">Go forward</string>
+    <string name="action_home">Home page</string>
+    <string name="action_admob_info">AdMob Monetization</string>
+    <string name="ad_label">Advertisement</string>
+
+    <!-- Disclaimer -->
+    <string name="disclaimer_text">Independent companion app for cscsevaharyana.blogspot.com. Informational updates and public links are provided for citizen convenience; not an official government portal.</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "CSC Seva Haryana",
+  "description": "Citizen updates, scheme guides, and web portal companion for cscsevaharyana.blogspot.com with Google AdMob monetization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
